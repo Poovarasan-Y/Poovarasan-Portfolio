@@ -1,0 +1,9 @@
+# Treat large HTML files as documentation so they don't dominate the stats
+index.html linguist-documentation
+
+# Ensure your icons folder doesn't get confused for code
+icons/* linguist-vendored
+
+# Explicitly tell GitHub to measure these
+*.js linguist-detectable=true
+*.css linguist-detectable=true
